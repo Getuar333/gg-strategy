@@ -4,7 +4,6 @@ import { AuthProvider } from './context/AuthContext';
 import ProtectedRoute from './components/ProtectedRoute';
 import Layout from './components/Layout';
 
-import GgGroupLandingPage from './pages/GgGroupLandingPage';
 import LoginPage from './pages/Login';
 import RegisterPage from './pages/Register';
 import Dashboard from './pages/Dashboard';
@@ -12,6 +11,7 @@ import Home from './pages/Home';
 import CalendarPage from './pages/CalendarPage';
 import PortfolioPage from './pages/PortfolioPage';
 import Settings from './pages/Settings';
+import InformationPage from './pages/InformationPage';
 import ClockStudioPage from './pages/ClockStudioPage';
 import AIAssistantPage from './pages/AIAssistantPage';
 
@@ -89,6 +89,16 @@ const App: React.FC = () => {
             }
           />
           <Route
+            path="/information"
+            element={
+              <ProtectedRoute>
+                <Layout>
+                  <InformationPage />
+                </Layout>
+              </ProtectedRoute>
+            }
+          />
+          <Route
             path="/clock-studio"
             element={
               <ProtectedRoute>
@@ -108,7 +118,7 @@ const App: React.FC = () => {
               </ProtectedRoute>
             }
           />
-          <Route path="/" element={<GgGroupLandingPage />} />
+          <Route path="/" element={<Navigate to="/dashboard" replace />} />
           <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </AuthProvider>
