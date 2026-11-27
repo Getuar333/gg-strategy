@@ -19,6 +19,7 @@
    - Choose repository
    - Build command: `npm run build`
    - Publish directory: `dist`
+   - The frontend includes `public/_redirects` to serve the SPA entry point for client-side routes.
    - Deploy!
 
 3. **Environment Variables:**
