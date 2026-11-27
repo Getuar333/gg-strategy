@@ -96,7 +96,6 @@ const LoginPage: React.FC = () => {
         <Link to="/register" className="auth-secondary-link mt-4 block">
           <Button type="button" variant="secondary" size="lg" className="auth-secondary-button w-full">Krijo Llogari</Button>
         </Link>
-        <Link to="/" className="auth-home-link">Back to G.G GROUP</Link>
       </section>
     </main>
   );

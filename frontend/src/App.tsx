@@ -2,15 +2,14 @@ import React from 'react';
 import { BrowserRouter, Routes, Route, Navigate } from 'react-router-dom';
 import { AuthProvider } from './context/AuthContext';
 import ProtectedRoute from './components/ProtectedRoute';
-import PublicOnlyRoute from './components/PublicOnlyRoute';
 import Layout from './components/Layout';
 
 import LoginPage from './pages/Login';
 import RegisterPage from './pages/Register';
-import GroupLandingPage from './pages/GroupLandingPage';
 import Dashboard from './pages/Dashboard';
 import Home from './pages/Home';
 import CalendarPage from './pages/CalendarPage';
+import PortfolioPage from './pages/PortfolioPage';
 import Settings from './pages/Settings';
 import InformationPage from './pages/InformationPage';
 import ClockStudioPage from './pages/ClockStudioPage';
@@ -21,8 +20,8 @@ const App: React.FC = () => {
     <BrowserRouter>
       <AuthProvider>
         <Routes>
-          <Route path="/login" element={<PublicOnlyRoute><LoginPage /></PublicOnlyRoute>} />
-          <Route path="/register" element={<PublicOnlyRoute><RegisterPage /></PublicOnlyRoute>} />
+          <Route path="/login" element={<LoginPage />} />
+          <Route path="/register" element={<RegisterPage />} />
 
           <Route
             path="/dashboard"
@@ -69,6 +68,17 @@ const App: React.FC = () => {
           />
 
           <Route
+            path="/portfolio"
+            element={
+              <ProtectedRoute>
+                <Layout>
+                  <PortfolioPage />
+                </Layout>
+              </ProtectedRoute>
+            }
+          />
+
+          <Route
             path="/settings"
             element={
               <ProtectedRoute>
@@ -108,7 +118,7 @@ const App: React.FC = () => {
               </ProtectedRoute>
             }
           />
-          <Route path="/" element={<GroupLandingPage />} />
+          <Route path="/" element={<Navigate to="/dashboard" replace />} />
           <Route path="*" element={<Navigate to="/dashboard" replace />} />
         </Routes>
       </AuthProvider>
