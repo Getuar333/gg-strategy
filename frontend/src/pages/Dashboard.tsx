@@ -8,7 +8,7 @@ import { CreateTaskInput, Task, TaskPriority, TaskStatus, UpdateTaskInput } from
 import Button from '../components/Button';
 import GlassPanel from '../components/GlassPanel';
 
-// Eshte duke u bere nje ndryshim i ri dhe i madh ne kete projekt
+
 
 interface TaskFormState extends CreateTaskInput {
   status: TaskStatus;

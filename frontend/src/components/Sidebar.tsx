@@ -7,7 +7,6 @@ import {
   FiClock,
   FiCpu,
   FiFolder,
-  FiInfo,
   FiLogOut,
   FiMenu,
   FiSettings,
@@ -23,7 +22,6 @@ const navItems = [
   { path: '/calendar', label: 'Calendar', icon: FiCalendar },
   { path: '/portfolio', label: 'Portfolio', icon: FiFolder },
   { path: '/settings', label: 'Settings', icon: FiSettings },
-  { path: '/information', label: 'Information', icon: FiInfo },
   { path: '/clock-studio', label: 'Clock Studio', icon: FiClock },
   { path: '/ai-assistant', label: 'AI Assistant', icon: FiCpu },
 ];
