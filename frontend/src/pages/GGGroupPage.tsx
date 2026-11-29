@@ -1,13 +1,14 @@
 import React from 'react';
 import {
   FiArrowUpRight,
-  FiBriefcase,
-  FiGlobe,
+  FiCrosshair,
+  FiEye,
+  FiHexagon,
   FiMail,
   FiMapPin,
   FiPhone,
-  FiTarget,
 } from 'react-icons/fi';
+import founderPhoto from '../assets/profile-gggroup.JPG?url';
 
 const personalInformation = {
   firstName: 'Getuar',
@@ -22,7 +23,7 @@ const personalInformation = {
 const GGGroupPage: React.FC = () => (
   <div className="feature-page gg-group-page px-4 py-7 sm:px-6 lg:px-8">
     <header className="gg-group-hero">
-      <p className="feature-eyebrow"><FiGlobe /> G.G GROUP Inc.</p>
+      <p className="feature-eyebrow"><FiHexagon /> G.G GROUP Inc.</p>
       <p className="gg-group-kicker">GLOBAL TECHNOLOGY &amp; INNOVATION</p>
       <h1>Building Technology.<br />Creating Impact.</h1>
       <p className="gg-group-intro">
@@ -32,24 +33,47 @@ const GGGroupPage: React.FC = () => (
       </p>
     </header>
 
-    <section className="gg-group-objectives" aria-labelledby="objectives-title">
-      <div className="gg-group-section-heading">
-        <p>Our direction</p>
-        <h2 id="objectives-title">Purpose-led innovation</h2>
+    <section className="gg-company-overview" aria-labelledby="overview-title">
+      <div className="gg-overview-heading">
+        <span aria-hidden="true" />
+        <h2 id="overview-title">COMPANY <strong>OVERVIEW</strong></h2>
       </div>
-      <div className="gg-objective-grid">
-        {[
-          'Building innovative technology products.',
-          'Developing useful digital solutions.',
-          'Supporting long-term product development.',
-          'Exploring new technology opportunities.',
-          'Creating meaningful impact through technology.',
-        ].map((objective) => (
-          <article className="gg-objective" key={objective}>
-            <FiTarget aria-hidden="true" />
-            <p>{objective}</p>
+      <div className="gg-overview-layout">
+        <div className="gg-overview-mark" aria-label="G.G GROUP overview">
+          <div className="gg-overview-ring gg-overview-ring--outer" />
+          <div className="gg-overview-ring gg-overview-ring--middle" />
+          <div className="gg-overview-ring gg-overview-ring--inner">
+            <p>G.G Group, Inc.</p>
+            <h3>Building Technology</h3>
+          </div>
+        </div>
+        <div className="gg-overview-details">
+          <article className="gg-overview-detail gg-overview-detail--mission">
+            <div className="gg-overview-detail-icon"><FiCrosshair aria-hidden="true" /></div>
+            <div>
+              <h3>Mission</h3>
+              <p>To ensure that every individual has access to our projects.</p>
+            </div>
           </article>
-        ))}
+          <article className="gg-overview-detail gg-overview-detail--vision">
+            <div className="gg-overview-detail-icon"><FiEye aria-hidden="true" /></div>
+            <div>
+              <h3>Vision</h3>
+              <p>Striving to offer you projects that are good and safe for users, in every instance of use.</p>
+            </div>
+          </article>
+          <article className="gg-overview-detail gg-overview-detail--values">
+            <div className="gg-overview-detail-icon"><FiMapPin aria-hidden="true" /></div>
+            <div>
+              <h3>Values</h3>
+              <ul>
+                <li>Integrity</li>
+                <li>Accountability</li>
+                <li>Honesty</li>
+              </ul>
+            </div>
+          </article>
+        </div>
       </div>
     </section>
 
@@ -60,79 +84,63 @@ const GGGroupPage: React.FC = () => (
       </div>
       <div className="gg-direction-grid">
         <article className="gg-direction-card gg-direction-card--strategy">
-          <div className="gg-direction-icon"><FiTarget aria-hidden="true" /></div>
-          <p className="gg-direction-label">Digital Product</p>
+          <div className="gg-direction-icon"><FiEye aria-hidden="true" /></div>
+          <p className="gg-direction-label">Our Vision</p>
           <h3>G.G Strategy</h3>
           <p>
-            The existing productivity and strategy management application, designed as the first
-            digital product of G.G GROUP.
+            The existing productivity and strategy management application, designed as the first digital product of G.G Group.
           </p>
-          <ul>
-            <li>Personal task management</li>
-            <li>Planning and organization</li>
-            <li>Notes and productivity</li>
-            <li>Calendar and time management</li>
-            <li>Strategic organization of daily activities</li>
-          </ul>
         </article>
 
         <article className="gg-direction-card gg-direction-card--holding">
-          <div className="gg-direction-icon"><FiBriefcase aria-hidden="true" /></div>
-          <p className="gg-direction-label">Strategic Direction</p>
+          <div className="gg-direction-icon"><FiCrosshair aria-hidden="true" /></div>
+          <p className="gg-direction-label">Our Mission</p>
           <h3>G.G Holding</h3>
           <p>
-            A strategic business and investment direction within G.G GROUP, focused on long-term
-            planning and opportunities rather than an established investment institution.
+            A strategic business and investment direction within G.G Group, focused on long-term planning and opportunities rather than an established investment institution.
           </p>
-          <ul>
-            <li>Strategic oversight of business activities and ventures</li>
-            <li>Supporting existing and future projects</li>
-            <li>Long-term business planning and growth</li>
-            <li>Identifying investment and partnership opportunities</li>
-            <li>Developing a portfolio of future initiatives</li>
-          </ul>
         </article>
       </div>
     </section>
 
     <section className="gg-founder" aria-labelledby="founder-title">
-      <div className="gg-founder-heading">
-        <p>Leadership</p>
-        <h2 id="founder-title">Meet the Founder</h2>
-      </div>
-      <div className="gg-founder-grid">
-        <article className="gg-founder-profile">
-          <div className="gg-founder-monogram" aria-hidden="true">GG</div>
-          <div>
-            <h3>{personalInformation.firstName} {personalInformation.lastName}</h3>
-            <p>Founder of G.G GROUP Inc.</p>
-          </div>
-        </article>
-        <div className="gg-founder-copy">
-          <p>
+      <div className="gg-founder-brand">G.G <span>GROUP</span></div>
+      <div className="gg-founder-layout">
+        <div className="gg-founder-photo-wrap">
+          <div className="gg-founder-photo-orbit" aria-hidden="true" />
+          <img src={founderPhoto} alt="Getuar Gashi, founder of G.G GROUP Inc." />
+        </div>
+        <div className="gg-founder-panel">
+          <p className="gg-founder-eyebrow">Leadership</p>
+          <h2 id="founder-title">Meet<br />Our Founder</h2>
+          <p className="gg-founder-summary">
             Getuar initiated G.G GROUP from an interest in technology, software development,
             innovation and building digital products that solve real problems.
           </p>
-          <div className="gg-contact-list">
-            <a href={`tel:${personalInformation.phone}`}><FiPhone /> <span><small>Phone</small>{personalInformation.phone}</span></a>
-            <a href={`mailto:${personalInformation.email}`}><FiMail /> <span><small>Email</small>{personalInformation.email}</span></a>
-            <p><FiMapPin /> <span><small>Location</small>{personalInformation.location}</span></p>
-            <a href={personalInformation.linkedin} target="_blank" rel="noreferrer">
-              <span className="gg-linkedin-mark">in</span>
-              <span><small>LinkedIn</small>View LinkedIn profile</span>
-            </a>
-          </div>
+          <strong className="gg-founder-name">{personalInformation.firstName} {personalInformation.lastName}</strong>
+          <span className="gg-founder-role">Founder of G.G GROUP Inc.</span>
         </div>
       </div>
-      <aside className="gg-portfolio-callout">
-        <div>
-          <p>Explore the Founder&apos;s Portfolio</p>
-          <span>Discover the person behind G.G GROUP — explore personal projects, technical skills, experience and the journey behind the ideas.</span>
+      <div className="gg-founder-bottom">
+        <div className="gg-contact-list">
+          <a href={`tel:${personalInformation.phone}`}><FiPhone /> <span><small>Phone</small>{personalInformation.phone}</span></a>
+          <a href={`mailto:${personalInformation.email}`}><FiMail /> <span><small>Email</small>{personalInformation.email}</span></a>
+          <p><FiMapPin /> <span><small>Location</small>{personalInformation.location}</span></p>
+          <a href={personalInformation.linkedin} target="_blank" rel="noreferrer">
+            <span className="gg-linkedin-mark">in</span>
+            <span><small>LinkedIn</small>View LinkedIn profile</span>
+          </a>
         </div>
-        <a href={personalInformation.portfolio} target="_blank" rel="noreferrer">
-          Explore Portfolio <FiArrowUpRight />
-        </a>
-      </aside>
+        <aside className="gg-portfolio-callout">
+          <div>
+            <p>Explore the Founder&apos;s Portfolio</p>
+            <span>Discover personal projects, technical skills and the journey behind G.G GROUP.</span>
+          </div>
+          <a href={personalInformation.portfolio} target="_blank" rel="noreferrer">
+            Explore Portfolio <FiArrowUpRight />
+          </a>
+        </aside>
+      </div>
     </section>
   </div>
 );

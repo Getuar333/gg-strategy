@@ -6,7 +6,7 @@ import {
   FiCheckSquare,
   FiClock,
   FiCpu,
-  FiGlobe,
+  FiHexagon,
   FiInfo,
   FiLogOut,
   FiMenu,
@@ -23,7 +23,7 @@ const navItems = [
   { path: '/calendar', label: 'Calendar', icon: FiCalendar },
   { path: '/clock-studio', label: 'Clock Studio', icon: FiClock },
   { path: '/ai-assistant', label: 'AI Assistant', icon: FiCpu },
-  { path: '/gg-group', label: 'G.G Group', icon: FiGlobe },
+  { path: '/gg-group', label: 'G.G Group', icon: FiHexagon },
   { path: '/about-us', label: 'About Us', icon: FiInfo },
   { path: '/settings', label: 'Settings', icon: FiSettings },
 ];
@@ -82,7 +82,14 @@ const Sidebar: React.FC = () => {
                   active ? 'is-active text-white' : 'text-slate-400 hover:bg-white/10 hover:text-white'
                 }`}
               >
-                <Icon className="h-4 w-4 shrink-0" />
+                {item.path === '/gg-group' ? (
+                  <span className="sidebar-special-icon" aria-hidden="true">
+                    <Icon />
+                    <b>GG</b>
+                  </span>
+                ) : (
+                  <Icon className="h-4 w-4 shrink-0" />
+                )}
                 <span>{item.label}</span>
               </Link>
             );
