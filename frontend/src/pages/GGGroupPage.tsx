@@ -3,7 +3,6 @@ import {
   FiArrowUpRight,
   FiCrosshair,
   FiEye,
-  FiHexagon,
   FiMail,
   FiMapPin,
   FiPhone,
@@ -23,14 +22,17 @@ const personalInformation = {
 const GGGroupPage: React.FC = () => (
   <div className="feature-page gg-group-page px-4 py-7 sm:px-6 lg:px-8">
     <header className="gg-group-hero">
-      <p className="feature-eyebrow"><FiHexagon /> G.G GROUP Inc.</p>
-      <p className="gg-group-kicker">GLOBAL TECHNOLOGY &amp; INNOVATION</p>
-      <h1>Building Technology.<br />Creating Impact.</h1>
-      <p className="gg-group-intro">
-        G.G GROUP Inc. is a technology and innovation-focused company dedicated to developing
-        digital products, software solutions and strategic technology initiatives that address
-        real-world needs.
-      </p>
+      <div className="gg-hero-animation" aria-label="G.G Group visual">
+        <div className="gg-hero-orbit gg-hero-orbit--outer" />
+        <div className="gg-hero-orbit gg-hero-orbit--middle" />
+        <div className="gg-hero-core">
+          <span>G.G</span>
+          <small>Group</small>
+        </div>
+        <i className="gg-hero-node gg-hero-node--one" />
+        <i className="gg-hero-node gg-hero-node--two" />
+        <i className="gg-hero-node gg-hero-node--three" />
+      </div>
     </header>
 
     <section className="gg-company-overview" aria-labelledby="overview-title">
@@ -104,21 +106,21 @@ const GGGroupPage: React.FC = () => (
     </section>
 
     <section className="gg-founder" aria-labelledby="founder-title">
-      <div className="gg-founder-brand">G.G <span>GROUP</span></div>
+      <div className="gg-founder-brand">G.G <span>Group</span></div>
       <div className="gg-founder-layout">
         <div className="gg-founder-photo-wrap">
           <div className="gg-founder-photo-orbit" aria-hidden="true" />
-          <img src={founderPhoto} alt="Getuar Gashi, founder of G.G GROUP Inc." />
+          <img src={founderPhoto} alt="Getuar Gashi, founder of G.G Group Inc." />
         </div>
         <div className="gg-founder-panel">
           <p className="gg-founder-eyebrow">Leadership</p>
           <h2 id="founder-title">Meet<br />Our Founder</h2>
           <p className="gg-founder-summary">
-            Getuar initiated G.G GROUP from an interest in technology, software development,
+            Getuar initiated G.G Group from an interest in technology, software development,
             innovation and building digital products that solve real problems.
           </p>
           <strong className="gg-founder-name">{personalInformation.firstName} {personalInformation.lastName}</strong>
-          <span className="gg-founder-role">Founder of G.G GROUP Inc.</span>
+          <span className="gg-founder-role">Founder of G.G Group Inc.</span>
         </div>
       </div>
       <div className="gg-founder-bottom">
@@ -134,7 +136,7 @@ const GGGroupPage: React.FC = () => (
         <aside className="gg-portfolio-callout">
           <div>
             <p>Explore the Founder&apos;s Portfolio</p>
-            <span>Discover personal projects, technical skills and the journey behind G.G GROUP.</span>
+            <span>Discover personal projects, technical skills and the journey behind G.G Group.</span>
           </div>
           <a href={personalInformation.portfolio} target="_blank" rel="noreferrer">
             Explore Portfolio <FiArrowUpRight />
