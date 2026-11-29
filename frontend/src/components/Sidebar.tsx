@@ -16,7 +16,7 @@ import {
 } from 'react-icons/fi';
 import { useAuth } from '../context/AuthContext';
 import Button from './Button';
-
+// Get is here to import the icons for social profiles
 const navItems = [
   { path: '/dashboard', label: 'Dashboard', icon: FiCheckSquare },
   { path: '/home', label: 'Notes', icon: FiBookOpen },
