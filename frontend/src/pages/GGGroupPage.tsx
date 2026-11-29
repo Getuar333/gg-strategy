@@ -8,7 +8,7 @@ import {
   FiMapPin,
   FiPhone,
 } from 'react-icons/fi';
-import founderPhoto from '../assets/profile-gggroup.JPG?url';
+import founderPhoto from '../assets/profile-gggroup.jpg?url';
 
 const personalInformation = {
   firstName: 'Getuar',
