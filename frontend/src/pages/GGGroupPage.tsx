@@ -106,7 +106,7 @@ const GGGroupPage: React.FC = () => (
     </section>
 
     <section className="gg-founder" aria-labelledby="founder-title">
-      <div className="gg-founder-brand">G.G <span>Group</span></div>
+      <div className="gg-founder-brand">G.G <span>GROUP</span></div>
       <div className="gg-founder-layout">
         <div className="gg-founder-photo-wrap">
           <div className="gg-founder-photo-orbit" aria-hidden="true" />
