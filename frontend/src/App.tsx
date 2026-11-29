@@ -9,11 +9,11 @@ import RegisterPage from './pages/Register';
 import Dashboard from './pages/Dashboard';
 import Home from './pages/Home';
 import CalendarPage from './pages/CalendarPage';
-import PortfolioPage from './pages/PortfolioPage';
 import Settings from './pages/Settings';
-import InformationPage from './pages/InformationPage';
 import ClockStudioPage from './pages/ClockStudioPage';
 import AIAssistantPage from './pages/AIAssistantPage';
+import GGGroupPage from './pages/GGGroupPage';
+import AboutUsPage from './pages/AboutUsPage';
 
 const App: React.FC = () => {
   return (
@@ -68,11 +68,11 @@ const App: React.FC = () => {
           />
 
           <Route
-            path="/portfolio"
+            path="/gg-group"
             element={
               <ProtectedRoute>
                 <Layout>
-                  <PortfolioPage />
+                  <GGGroupPage />
                 </Layout>
               </ProtectedRoute>
             }
@@ -89,11 +89,11 @@ const App: React.FC = () => {
             }
           />
           <Route
-            path="/information"
+            path="/about-us"
             element={
               <ProtectedRoute>
                 <Layout>
-                  <InformationPage />
+                  <AboutUsPage />
                 </Layout>
               </ProtectedRoute>
             }

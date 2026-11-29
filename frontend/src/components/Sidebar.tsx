@@ -6,7 +6,7 @@ import {
   FiCheckSquare,
   FiClock,
   FiCpu,
-  FiFolder,
+  FiGlobe,
   FiInfo,
   FiLogOut,
   FiMenu,
@@ -21,11 +21,11 @@ const navItems = [
   { path: '/dashboard', label: 'Dashboard', icon: FiCheckSquare },
   { path: '/home', label: 'Notes', icon: FiBookOpen },
   { path: '/calendar', label: 'Calendar', icon: FiCalendar },
-  { path: '/portfolio', label: 'Portfolio', icon: FiFolder },
-  { path: '/settings', label: 'Settings', icon: FiSettings },
-  { path: '/information', label: 'Information', icon: FiInfo },
   { path: '/clock-studio', label: 'Clock Studio', icon: FiClock },
   { path: '/ai-assistant', label: 'AI Assistant', icon: FiCpu },
+  { path: '/gg-group', label: 'G.G Group', icon: FiGlobe },
+  { path: '/about-us', label: 'About Us', icon: FiInfo },
+  { path: '/settings', label: 'Settings', icon: FiSettings },
 ];
 
 const Sidebar: React.FC = () => {
