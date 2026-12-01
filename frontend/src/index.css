@@ -706,105 +706,12 @@ textarea {
   animation: gg-page-enter 550ms ease-out both;
 }
 
-.gg-hero-animation {
-  position: relative;
-  display: grid;
-  width: clamp(170px, 22vw, 230px);
+.gg-hero-illustration {
+  display: block;
+  width: clamp(180px, 24vw, 228px);
   aspect-ratio: 1;
-  place-items: center;
-}
-
-.gg-hero-orbit {
-  position: absolute;
-  border-radius: 50%;
-  pointer-events: none;
-}
-
-.gg-hero-orbit--outer {
-  inset: 0;
-  border: 1px solid rgba(171, 153, 240, 0.22);
-  box-shadow: 0 0 38px rgba(126, 99, 211, 0.08);
-  animation: gg-orbit-spin 18s linear infinite;
-}
-
-.gg-hero-orbit--outer::before,
-.gg-hero-orbit--outer::after {
-  position: absolute;
-  width: 7px;
-  height: 7px;
-  border-radius: 50%;
-  background: #a99af0;
-  box-shadow: 0 0 12px rgba(169, 154, 240, 0.75);
-  content: "";
-}
-
-.gg-hero-orbit--outer::before {
-  top: 12%;
-  left: 15%;
-}
-
-.gg-hero-orbit--outer::after {
-  right: 8%;
-  bottom: 22%;
-}
-
-.gg-hero-orbit--middle {
-  inset: 17%;
-  border: 1px dashed rgba(130, 160, 224, 0.34);
-  animation: gg-orbit-spin 12s linear reverse infinite;
-}
-
-.gg-hero-core {
-  position: relative;
-  z-index: 2;
-  display: grid;
-  width: 44%;
-  aspect-ratio: 1;
-  place-items: center;
-  align-content: center;
-  border: 1px solid rgba(199, 187, 255, 0.25);
-  border-radius: 50%;
-  background: radial-gradient(circle at 35% 28%, rgba(154, 129, 236, 0.38), rgba(59, 75, 139, 0.19) 58%, rgba(12, 15, 29, 0.9));
-  box-shadow: 0 0 42px rgba(122, 100, 205, 0.22), inset 0 1px rgba(255, 255, 255, 0.12);
-  color: #f6f3ff;
-  animation: gg-core-pulse 4.5s ease-in-out infinite;
-}
-
-.gg-hero-core span {
-  font-size: clamp(1rem, 2vw, 1.35rem);
-  font-weight: 820;
-  letter-spacing: -0.09em;
-}
-
-.gg-hero-core small {
-  margin-top: 2px;
-  color: #aaa5c9;
-  font-size: 0.4rem;
-  font-weight: 800;
-  letter-spacing: 0.22em;
-}
-
-.gg-hero-node {
-  position: absolute;
-  z-index: 1;
-  width: 5px;
-  height: 5px;
-  border-radius: 50%;
-  background: #7ea2de;
-  box-shadow: 0 0 14px rgba(126, 162, 222, 0.8);
-}
-
-.gg-hero-node--one { top: 27%; right: 20%; }
-.gg-hero-node--two { bottom: 20%; left: 24%; }
-.gg-hero-node--three { top: 50%; left: 4%; }
-
-@keyframes gg-orbit-spin {
-  to { transform: rotate(360deg); }
-}
-
-@keyframes gg-core-pulse {
-  0%, 100% { transform: scale(1); box-shadow: 0 0 42px rgba(122, 100, 205, 0.22), inset 0 1px rgba(255, 255, 255, 0.12); }
-  50% { transform: scale(1.035); box-shadow: 0 0 54px rgba(122, 100, 205, 0.34), inset 0 1px rgba(255, 255, 255, 0.16); }
+  border-radius: 14px;
+  box-shadow: 0 18px 48px rgba(4, 8, 24, 0.28);
 }
 
 .gg-company-overview {
@@ -1855,11 +1762,6 @@ textarea {
 @media (prefers-reduced-motion: reduce) {
   .gg-group-hero,
   .about-us-hero {
-    animation: none;
-  }
-
-  .gg-hero-orbit,
-  .gg-hero-core {
     animation: none;
   }
 

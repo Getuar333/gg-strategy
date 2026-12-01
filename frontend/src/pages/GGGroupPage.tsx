@@ -7,6 +7,7 @@ import {
   FiMapPin,
   FiPhone,
 } from 'react-icons/fi';
+import heroIllustration from '../assets/gg-group-pointing.svg?url';
 import founderPhoto from '../assets/profile-gggroup.jpg?url';
 
 const personalInformation = {
@@ -22,17 +23,11 @@ const personalInformation = {
 const GGGroupPage: React.FC = () => (
   <div className="feature-page gg-group-page px-4 py-7 sm:px-6 lg:px-8">
     <header className="gg-group-hero">
-      <div className="gg-hero-animation" aria-label="G.G Group visual">
-        <div className="gg-hero-orbit gg-hero-orbit--outer" />
-        <div className="gg-hero-orbit gg-hero-orbit--middle" />
-        <div className="gg-hero-core">
-          <span>G.G</span>
-          <small>Group</small>
-        </div>
-        <i className="gg-hero-node gg-hero-node--one" />
-        <i className="gg-hero-node gg-hero-node--two" />
-        <i className="gg-hero-node gg-hero-node--three" />
-      </div>
+      <img
+        className="gg-hero-illustration"
+        src={heroIllustration}
+        alt="A hand pointing toward a person"
+      />
     </header>
 
     <section className="gg-company-overview" aria-labelledby="overview-title">
